@@ -1,0 +1,13 @@
+{
+  "name": "testing-lab-terminal-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSE482 Automated Software Testing - Part B (Cypress E2E)",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}

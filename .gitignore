@@ -1,0 +1,7 @@
+target/
+node_modules/
+cypress/videos/
+.idea/
+*.iml
+.DS_Store
+config.bat
